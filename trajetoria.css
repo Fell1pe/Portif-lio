@@ -1,0 +1,292 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #317283;
+    color: #c4d0c8;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+}
+
+.topo {
+    background-color: #18251d;
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #dce7df;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: #1fa0c0;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu a,
+.github-topo {
+    color: #dce7df;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.menu a:hover,
+.menu .selecionado,
+.github-topo {
+    color: #1fa0c0;
+}
+
+.introducao {
+    width: 85%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 90px 0;
+    animation: aparecer 1.2s ease forwards;
+}
+
+.sobretitulo {
+    color: #3cb9d8;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.introducao h1 {
+    color: #edf4ee;
+    font-size: 55px;
+    line-height: 1.2;
+}
+
+.introducao h1 span,
+.final h2 span {
+    color: #3cb9d8;
+}
+
+.resumo {
+    max-width: 650px;
+    margin: 25px 0;
+    color: #d0e4d5;
+}
+
+.botao {
+    display: inline-block;
+    color: #edf4ee;
+    border: 1px solid #1fa0c0;
+    border-radius: 8px;
+    padding: 12px 20px;
+    margin-top: 10px;
+}
+
+.botao:hover {
+    background-color: #1fa0c0;
+    color: #18251d;
+}
+
+.marcadores {
+    display: flex;
+    gap: 50px;
+    margin-top: 60px;
+    padding-top: 25px;
+    border-top: 1px solid #2d4535;
+}
+
+.marcadores div {
+    display: flex;
+    flex-direction: column;
+}
+
+.marcadores strong {
+    color: #edf4ee;
+    font-size: 23px;
+}
+
+.marcadores span {
+    color: #d0e4d5;
+    font-size: 12px;
+}
+
+.secao {
+    padding: 75px 8%;
+    background-color: #18251d;
+}
+
+.cabecalho-secao {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.cabecalho-secao h2,
+.final h2 {
+    color: #edf4ee;
+    font-size: 35px;
+}
+
+.cabecalho-secao p { 
+    color: #d0e4d5;
+}
+
+.timeline {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.cartao {
+    background-color: #19221c;
+    border: 1px solid #2d4535;
+    border-radius: 40px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.ano {
+    color: #1fa0c0;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.cartao h3,
+.aprendizado-card h3 {
+    color: #edf4ee;
+    margin: 8px 0 12px;
+}
+
+.cartao p {
+    font-size: 14px;
+}
+
+.evento {
+    margin-top: 15px;
+    padding: 25px;
+    background-color: #223329;
+    border-radius: 40px;
+    text-align: justify;
+}
+
+.evento strong {
+    color: #dce7df;
+}
+
+.tags {
+    color: #1fa0c0;
+    margin-top: 18px;
+    font-size: 12px;
+}
+
+.futuro {
+    border-style: dashed;
+}
+
+.aprendizados {
+    background-color: #317283;
+}
+
+.grade-aprendizados {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.aprendizado-card {
+    background-color: #18251d;
+    border: 1px solid #2d4535;
+    border-radius: 12px;
+    padding: 22px;
+}
+
+.aprendizado-card p {
+    color: #a5b3a8;
+    font-size: 13px;
+}
+
+.final {
+    background-color: #18251d;
+    text-align: center;
+    padding: 80px 8%;
+}
+
+.rodape {
+    background-color: #18251d;
+    border-top: 1px solid #2d4535;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    color: #a5b3a8;
+    font-size: 12px;
+}
+@keyframes aparecer {
+    from {
+        transform: translateY(50px);
+    }
+
+    to {
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 800px) {
+    .grade-aprendizados {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .topo {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 550px) {
+    .menu {
+        gap: 12px;
+    }
+
+    .menu a,
+    .github-topo {
+        font-size: 12px;
+    }
+
+    .introducao h1 {
+        font-size: 38px;
+    }
+
+    .marcadores {
+        gap: 15px;
+    }
+
+    .marcadores span {
+        font-size: 10px;
+    }
+
+    .grade-aprendizados {
+        grid-template-columns: 1fr;
+    }
+
+    .cabecalho-secao h2,
+    .final h2 {
+        font-size: 27px;
+    }
+
+    .rodape {
+        gap: 10px;
+        font-size: 10px;
+    }
+}

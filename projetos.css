@@ -1,0 +1,552 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #317283;
+    color: #a5b3a8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.topo {
+    background-color: #18251d;
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+    color: #dce7df;
+    font-size: 28px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #1fa0c0;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.menu a {
+    color: #dce7df;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.menu a:hover,
+.menu a.selecionado {
+    color: #1fa0c0;
+}
+
+.github-topo {
+    color: #1fa0c0;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.github-topo:hover {
+    color: #ffffff;
+}
+
+.github-topo span {
+    margin-left: 5px;
+}
+
+main {
+    width: 85%;
+    max-width: 1200px;
+    margin: 60px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    animation: aparecer 1.2s ease forwards;
+}
+
+.apresentacao {
+    position: relative;
+    overflow: hidden;
+    background-color: #19221c;
+    padding: 60px;
+    border-radius: 45px;
+}
+
+.sobretitulo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #8fa99a;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.sobretitulo span {
+    width: 8px;
+    height: 8px;
+    background-color: #1fa0c0;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.apresentacao h1 {
+    color: #dce7df;
+    font-size: 48px;
+    line-height: 1.3;
+    font-weight: 600;
+    margin-bottom: 25px;
+    position: relative;
+    z-index: 1;
+}
+
+.apresentacao h1 span {
+    color: #1fa0c0;
+}
+
+.descricao {
+    max-width: 650px;
+    color: #c4d0c8;
+    font-size: 15px;
+    line-height: 1.9;
+    text-align: justify;
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 1;
+}
+
+.link-perfil {
+    display: inline-block;
+    color: #1fa0c0;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+    position: relative;
+    z-index: 1;
+}
+
+.link-perfil:hover {
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+.link-perfil span {
+    margin-left: 8px;
+}
+
+.decoracao {
+    position: absolute;
+    border: 1px solid rgba(31, 160, 192, 0.15);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.decoracao-um {
+    width: 350px;
+    height: 350px;
+    right: -100px;
+    top: -100px;
+}
+
+.decoracao-dois {
+    width: 220px;
+    height: 220px;
+    right: -35px;
+    top: -35px;
+}
+
+.projetos-section {
+    background-color: #18251d;
+    padding: 40px;
+    border-radius: 25px;
+}
+
+.cabecalho-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+.cabecalho-section .sobretitulo {
+    margin-bottom: 12px;
+}
+
+.cabecalho-section h2 {
+    color: #1fa0c0;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.nota {
+    color: #8fa99a;
+    font-size: 12px;
+    max-width: 300px;
+    text-align: right;
+    line-height: 1.8;
+}
+
+.grade-projetos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.projeto-card {
+    background-color: #19221c;
+    border: 1px solid #2b4032;
+    border-radius: 25px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    transition: 0.3s ease;
+}
+
+.projeto-card:hover {
+    transform: translateY(-7px);
+    border-color: #1fa0c0;
+    box-shadow: 0 8px 20px rgba(31, 160, 192, 0.12);
+}
+
+.projeto-info {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.projeto-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.categoria {
+    color: #1fa0c0;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.commits {
+    color: #8fa99a;
+    font-size: 11px;
+    background-color: #232e27;
+    padding: 5px 10px;
+    border-radius: 15px;
+}
+
+.projeto-info h3,
+.projeto-menor h3 {
+    color: #dce7df;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.projeto-info p,
+.projeto-menor p {
+    color: #c4d0c8;
+    font-size: 14px;
+    line-height: 1.9;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+.tecnologias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tecnologias span {
+    background-color: #232e27;
+    border: 1px solid #385342;
+    color: #a5b3a8;
+    padding: 6px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+.projeto-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #1fa0c0;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: auto;
+    transition: 0.3s;
+    width: fit-content;
+}
+
+.projeto-link:hover {
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+.grade-menores {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.projeto-menor {
+    background-color: #19221c;
+    border: 1px solid #2b4032;
+    border-radius: 20px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    transition: 0.3s ease;
+}
+
+.projeto-menor:hover {
+    transform: translateY(-7px);
+    border-color: #1fa0c0;
+    box-shadow: 0 8px 20px rgba(31, 160, 192, 0.12);
+}
+
+.menor-icone {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #232e27;
+    border-radius: 15px;
+    color: #1fa0c0;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.projeto-menor .projeto-meta {
+    align-items: flex-start;
+}
+
+.projeto-menor h3 {
+    font-size: 19px;
+}
+
+.projeto-menor p {
+    font-size: 13px;
+}
+
+.convite {
+    background-color: #19221c;
+    padding: 50px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.convite .sobretitulo {
+    justify-content: center;
+}
+
+.convite h2 {
+    color: #dce7df;
+    font-size: 32px;
+    line-height: 1.5;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.convite h2 span {
+    color: #1fa0c0;
+}
+
+.botao-github {
+    display: inline-block;
+    background-color: #232e27;
+    border: 1px solid #385342;
+    color: #1fa0c0;
+    padding: 13px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.botao-github:hover {
+    background-color: #20352a;
+    border-color: #1fa0c0;
+    color: #ffffff;
+    transform: translateY(-4px);
+}
+
+.botao-github span {
+    margin-left: 8px;
+}
+
+.rodape {
+    margin-top: auto;
+    background-color: #18251d;
+    border-top: 1px solid #2b4032;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.rodape span {
+    color: #8fa99a;
+    font-size: 13px;
+}
+
+@keyframes aparecer {
+    from {
+        transform: translateY(50px);
+    }
+
+    to {
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 1000px) {
+    main {
+        width: 90%;
+    }
+
+    .grade-menores {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .grade-projetos {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+    .topo {
+        padding: 20px 5%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .menu a {
+        font-size: 13px;
+    }
+
+    .github-topo {
+        font-size: 13px;
+    }
+
+    main {
+        width: 92%;
+        margin: 35px auto;
+        gap: 40px;
+    }
+
+    .apresentacao {
+        padding: 35px 25px;
+        border-radius: 30px;
+    }
+
+    .apresentacao h1 {
+        font-size: 35px;
+    }
+
+    .descricao {
+        font-size: 14px;
+    }
+
+    .projetos-section {
+        padding: 25px 18px;
+    }
+
+    .cabecalho-section {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .cabecalho-section h2 {
+        font-size: 25px;
+    }
+
+    .nota {
+        text-align: left;
+    }
+
+    .projeto-info {
+        padding: 20px;
+    }
+
+    .grade-menores {
+        grid-template-columns: 1fr;
+    }
+
+    .convite {
+        padding: 35px 20px;
+    }
+
+    .convite h2 {
+        font-size: 25px;
+    }
+
+    .rodape {
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+    }
+}
+
+@media (max-width: 400px) {
+    .menu {
+        gap: 15px;
+    }
+
+    .menu a {
+        font-size: 12px;
+    }
+
+    .apresentacao h1 {
+        font-size: 29px;
+    }
+
+    .projeto-meta {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .projeto-info h3 {
+        font-size: 20px;
+    }
+}

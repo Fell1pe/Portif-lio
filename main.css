@@ -1,0 +1,412 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #317283;
+    color: #a5b3a8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.topo {
+    background-color: #18251d;
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0px 3px 15px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+    color: #dce7df;
+    font-size: 28px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #1fa0c0;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.menu a {
+    color: #dce7df;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.menu a:hover,
+.menu a.selecionado {
+    color: #1fa0c0;
+}
+
+.github-topo {
+    color: #1fa0c0;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.github-topo:hover {
+    color: #ffffff;
+}
+
+.github-topo span {
+    margin-left: 5px;
+}
+
+.eu {
+    width: 85%;
+    max-width: 1200px;
+    margin: 60px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    align-items: center;
+}
+
+.rosto {
+    width: 300px;
+    height: 300px;
+    flex: 0 0 300px;
+    border-radius: 50%;
+    overflow: hidden;
+    transform: translateX(-50px)
+}
+
+.rosto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+#dados_P {
+    background-color: #19221c;
+    padding: 50px 60px;
+    border-radius: 150px;
+    gap: 300px;
+    display: flex;
+    flex-direction:row;
+    width: 110%;
+    height: 50vh;
+    align-items: center;
+    animation: aparecer 1.2s ease forwards;
+    
+}
+.ta {
+    flex: 1;
+    min-width: 0;
+}
+
+#dados_P h1 {
+    font-size: 50px;
+    color: #1fa0c0;
+    margin-bottom: 15px;
+}
+
+#dados_P p {
+    font-size: 16px;
+    line-height: 2;
+    color: #c4d0c8;
+    margin-bottom: 25px;
+    text-align: justify;
+}
+
+
+#dados_P i {
+    font-size: 30px;
+    color: #1fa0c0;
+    margin-right: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#dados_P i:hover {
+    color: #ffffff;
+    transform: translateY(-4px);
+}
+
+/* SOBRE MIM */
+
+#sobreM {
+    background-color: #18251d;
+    padding: 35px;
+    border-radius: 20px;
+    height:60vh;
+    width: 150vh;
+    box-sizing: border-box;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: aparecer 1.2s ease forwards;
+}
+
+#sobreM h3 {
+    color: #1fa0c0;
+    font-size:30px;
+    margin-bottom: 15px;
+}
+#sobreM h2 {
+    color: #1fa0c0;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+#sobreM p {
+    color: #c4d0c8;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+    text-align: justify;
+}
+
+
+.carrossel-container {
+    width: 100%;
+    height: 220px;
+    flex: 0 0 220px;
+    overflow: hidden;
+    position: relative;
+    margin-top: 25px;
+
+    mask-image: linear-gradient(
+        to right,
+        transparent,
+        black 5%,
+        black 95%,
+        transparent
+    );
+}
+
+.carrosel {
+    display: flex;
+    width: max-content;
+    height: 100%;
+    animation: deslizar 25s linear infinite;
+}
+
+.grupo-carrossel {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-right: 20px;
+    height: 100%;
+    flex-shrink: 0;
+}
+
+.grupo-carrossel img {
+    width: 250px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 40px;
+    flex-shrink: 0;
+    transition: 0.3s;
+}
+
+.grupo-carrossel img:hover {
+    transform: scale(1.05);
+    border-color: #1fa0c0;
+}
+
+@keyframes deslizar {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(calc(-1 * var(--distancia)));
+    }
+}
+
+.carrossel-container:hover .carrosel {
+    animation-play-state: paused;
+}
+
+
+.rodape {
+    margin-top: auto;
+    background-color: #18251d;
+    border-top: 1px solid #2b4032;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.rodape span {
+    color: #8fa99a;
+    font-size: 13px;
+}
+
+.modal-fundo {
+    position: fixed;
+    inset: 0;
+
+    background-color: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(8px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 9999;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: opacity 0.3s, visibility 0.3s;
+}
+
+
+
+.modal-fundo.ativo {
+    opacity: 1;
+    visibility: visible;
+     overflow: hidden;
+}
+
+
+
+.modal-conteudo {
+    position: relative;
+
+    width: 80%;
+    max-width: 650px;
+    min-height: 250px;
+
+    padding: 50px;
+
+    background-color: #19221c;
+    border: 1px solid #385342;
+    border-radius: 25px;
+
+    transform: scale(0.8);
+    transition: transform 0.3s;
+}
+
+.modal-fundo.ativo .modal-conteudo {
+    transform: scale(1);
+}
+
+
+.modal-conteudo h2 {
+    color: #1fa0c0;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.modal-conteudo p {
+    color: #c4d0c8;
+    font-size: 16px;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+.modal-fechar {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+
+    background: none;
+    border: none;
+
+    color: #1fa0c0;
+    font-size: 35px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.modal-fechar:hover {
+    color: white;
+    transform: scale(1.1);
+}
+
+.skils {
+    width: 90%;
+    margin: 80px auto;
+    padding: 20px;
+    background-color: #18251d;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+.skils h2 {
+    color: #1fa0c0;
+    font-size: 35px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.iconess {
+    display: grid;
+    grid-template-columns: repeat(4, 4fr);
+    gap: 30px;
+}
+
+.iconess i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 110px;
+    background-color: #232e27;
+    border-radius: 15px;
+    color: #a5b3a8;
+    font-size: 45px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.iconess i:hover {
+    color: #1fa0c0;
+    border-color: #1fa0c0;
+    background-color: #20352a;
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(31, 160, 192, 0.15);
+}
+
+
+@media (max-width: 600px) {
+    .modal-conteudo {
+        width: 90%;
+        padding: 40px 25px;
+    }
+
+    .modal-conteudo h2 {
+        font-size: 24px;
+    }
+
+    .modal-conteudo p {
+        font-size: 14px;
+    }
+}
+
+@keyframes aparecer {
+    from {
+        transform: translateY(50px);
+    
+    }
+
+    to {
+        transform: translateY(0);
+    }
+}
