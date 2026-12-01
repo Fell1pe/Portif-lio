@@ -78,7 +78,7 @@ main {
     display: flex;
     flex-direction: column;
     gap: 50px;
-    animation: aparecer 1.2s ease forwards;
+    animation: aparecer 1s ease;
 }
 
 .apresentacao {
@@ -224,7 +224,7 @@ main {
 }
 
 .projeto-card:hover {
-    transform: translateY(-7px);
+    transform: translateY(-5px);
     border-color: #1fa0c0;
     box-shadow: 0 8px 20px rgba(31, 160, 192, 0.12);
 }
@@ -329,20 +329,20 @@ main {
 }
 
 .projeto-menor:hover {
-    transform: translateY(-7px);
+    transform: translateY(-5px);
     border-color: #1fa0c0;
     box-shadow: 0 8px 20px rgba(31, 160, 192, 0.12);
 }
 
 .menor-icone {
-    width: 55px;
-    height: 55px;
+    width: 60px;
+    height: 60px;
     display: flex;
     align-items: center;
     justify-content: center;
     background-color: #232e27;
     border-radius: 15px;
-    color: #1fa0c0;
+    color: #46a2b9;
     font-size: 28px;
     margin-bottom: 25px;
 }
@@ -424,10 +424,12 @@ main {
 
 @keyframes aparecer {
     from {
-        transform: translateY(50px);
+        opacity: 0;
+        transform: translateY(30px);
     }
 
     to {
+        opacity: 1;
         transform: translateY(0);
     }
 }
@@ -437,12 +439,12 @@ main {
         width: 90%;
     }
 
-    .grade-menores {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
     .grade-projetos {
         grid-template-columns: 1fr;
+    }
+
+    .grade-menores {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
@@ -506,7 +508,7 @@ main {
     }
 
     .projeto-info {
-        padding: 20px;
+        padding: 22px;
     }
 
     .grade-menores {
