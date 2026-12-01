@@ -421,6 +421,11 @@ main {
     color: #8fa99a;
     font-size: 13px;
 }
+.rodape span a{
+ text-decoration: none;
+ color: #8fa99a;
+}
+
 
 @keyframes aparecer {
     from {

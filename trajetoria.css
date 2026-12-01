@@ -233,6 +233,8 @@ a {
     color: #a5b3a8;
     font-size: 12px;
 }
+
+
 @keyframes aparecer {
     from {
         transform: translateY(50px);
@@ -289,4 +291,5 @@ a {
         gap: 10px;
         font-size: 10px;
     }
+    
 }

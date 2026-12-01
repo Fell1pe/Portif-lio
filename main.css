@@ -114,7 +114,9 @@ body {
     flex: 1;
     min-width: 0;
 }
-
+.ta a {
+    text-decoration: none;
+}
 #dados_P h1 {
     font-size: 50px;
     color: #1fa0c0;
@@ -253,6 +255,10 @@ body {
 .rodape span {
     color: #8fa99a;
     font-size: 13px;
+}
+.rodape span a{
+ text-decoration: none;
+ color: #8fa99a;
 }
 
 .modal-fundo {
